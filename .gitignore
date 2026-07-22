@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+venv/
+logs/
+*.log
+rag_storage/
+data/
+.env
